@@ -88,6 +88,4 @@ Computed via finite differences on the Black-Scholes formula:
 3. **Convergence** - MC price vs. number of simulations
 4. **Portfolio Analytics** - Correlation heatmap, efficient frontier, VaR
 
-## License
 
-MIT
